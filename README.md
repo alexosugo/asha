@@ -17,7 +17,7 @@ Community health workers deliver primary care to hundreds of millions of people 
 | Encounter capture | FHIR R4 + SDC `QuestionnaireResponse` | Structured input the agent reasons over — and our eval measures the accuracy gap vs. unstructured text |
 | Trigger + context | CDS Hooks | O(1) integration: any CDS-Hooks-capable system calls Asha unmodified, vs. O(n) bespoke EHR integrations |
 | Advice delivery | CDS Cards | Standard green/yellow/red payload — no invented schema |
-| Inference record | FHIR `DetectedIssue` / `RiskAssessment` + `Provenance` | Auditable AI: model, version, prompt hash, guideline corpus version on every flag; supervision dashboards for free |
+| Inference record | FHIR `GuidanceResponse` + `DetectedIssue` + `Provenance` | Auditable AI: model, version, prompt hash, guideline corpus version on every flag; supervision dashboards for free |
 | Coding | CodeableConcepts via terminology service | LLM findings grounded to ICD/SNOMED codes |
 
 ## Documentation

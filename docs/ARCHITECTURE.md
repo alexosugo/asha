@@ -33,8 +33,8 @@
 │  Model tier (config): hosted frontier ⇄ on-device MedGemma 4B   │
 └──────────┬──────────────────────────────────┬───────────────────┘
            │ ③ CDS Cards:                     │ ④ FHIR write-back:
-           │   🟢 / 🟡 / 🔴 + rationale        │   DetectedIssue /
-           │   + protocol citation            │   RiskAssessment
+           │   🟢 / 🟡 / 🔴 + rationale        │   GuidanceResponse +
+           │   + protocol citation            │   DetectedIssue
            ▼                                  ▼   + Provenance
 ┌────────────────────┐            ┌──────────────────────────────┐
 │ CHW sees card      │            │ Auditable inference record:  │
@@ -50,7 +50,7 @@
 | ① | Encounter capture | **FHIR R4** Bundle; **SDC** `Questionnaire`/`QuestionnaireResponse` | The sick-child assessment is authored as an SDC Questionnaire — the data contract everything hangs off |
 | ② | Trigger | **CDS Hooks** — custom hook `chw-encounter-complete` (pattern of `encounter-discharge`) with prefetch templates | Discovery endpoint advertises the service; any CDS-Hooks client can call it |
 | ③ | Advice | **CDS Cards** (summary, detail, indicator `info`/`warning`/`critical`, source, links) | Indicator maps to green/yellow/red; `source.url` cites the guideline passage |
-| ④ | Inference record | **FHIR `DetectedIssue`** (per flagged problem) + **`RiskAssessment`** (per-domain verdicts) + **`Provenance`** | Provenance.agent carries model name/version; `Provenance.entity` references prompt-template hash + guideline corpus version. Aligned with HL7's *AI Transparency on FHIR* PSS |
+| ④ | Inference record | **FHIR `GuidanceResponse`** (the review itself — the Clinical Reasoning resource purpose-built for structured CDS output) + **`DetectedIssue`** (one per flagged problem, referenced from the GuidanceResponse) + **`Provenance`** | Provenance.agent carries model name/version; `Provenance.entity` references prompt-template hash + guideline corpus version. `RiskAssessment` reserved for cases where Asha genuinely estimates a clinical risk (its defined FHIR scope is prognosis, not review verdicts). Aligned with HL7's *AI Transparency on FHIR* PSS |
 | — | Terminology | CodeableConcepts bound to ICD-10 / SNOMED CT where licensing permits | **[open]** start with ICD-10 + a small curated ValueSet; full terminology-service integration is stretch |
 
 **Deliberately demonstrated pair**: CDS Hooks (no 2025 challenge winner used it) +

@@ -49,10 +49,13 @@ narrow enough to demand replication — which is part of the point of this proje
 Penda's AI Consult is wired directly into Penda's proprietary EHR. Reproducing it in
 another health system means re-building the integration from scratch — per system,
 per country. That is exactly the failure mode interoperability standards exist to
-eliminate, and **nobody has built the standards-based version**:
+eliminate, and **a standards-based version at the community-health tier is, as far
+as public evidence shows, unbuilt**:
 
-- No 2025 HL7 AI Challenge winner used CDS Hooks or SMART on FHIR — the field's
-  winning entries were enterprise data-conversion and workflow tooling.
+- No public coverage of the 2025 HL7 AI Challenge winners describes CDS Hooks or
+  SMART on FHIR usage — the documented winning entries were enterprise
+  data-conversion and workflow tooling. (Absence of coverage, not proof of
+  absence — but the lane is at minimum under-occupied.)
 - The Rwanda CHW–LLM study (University of Birmingham / UGHE / PATH, protocol
   published Oct 2025) evaluates GPT-4 on CHW consultations but as record-and-upload
   research, not an embedded, standards-based service.
@@ -79,9 +82,10 @@ Concretely, Asha must demonstrate:
 3. **The standards dividend, measured.** An eval on error-injected synthetic
    encounters comparing the agent's error-detection accuracy on structured FHIR
    input vs. the same encounters flattened to free text. Published query-synthesis
-   research ([FHIRPath-QA](https://arxiv.org/pdf/2602.23479)) shows structure-aware
-   approaches lifting accuracy 27%→79%; Asha measures the analogous gap for
-   encounter review. This is the HL7 AI Challenge's stated 2026 objective —
+   research ([FHIRPath-QA](https://arxiv.org/pdf/2602.23479)) reports structure-aware
+   approaches lifting accuracy 27%→79% <!-- verify citation + figures against the
+   paper before any submission use --> — motivation only; Asha's own measured
+   ablation is the number that matters. This is the HL7 AI Challenge's stated 2026 objective —
    *"demonstrate how structured, interoperable data improves AI performance"* —
    with a number attached.
 4. **Deployment realism.** An architecture note mapping the service onto a real

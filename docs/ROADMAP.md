@@ -37,7 +37,7 @@ Goal: real reviews, recorded transparently.
 - [ ] Agent: context assembler → RAG → structured per-domain verdict
       (4 Penda-aligned error domains) → CDS Cards with citations
 - [ ] Output validator: uncited rationale is dropped
-- [ ] **FHIR write-back**: DetectedIssue + RiskAssessment + Provenance
+- [ ] **FHIR write-back**: GuidanceResponse + DetectedIssue + Provenance
       (model id/version, prompt hash, corpus version)
 - [ ] Scenario library grown to ~20 templates → ~100+ generated variants
 - [ ] Milestone demo: a missed danger-sign scenario produces a red card with an
