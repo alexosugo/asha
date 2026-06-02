@@ -6,12 +6,18 @@ Annual Plenary & WGM, September 2026. Challenge page:
 
 ## Week 0 admin (immediately, in parallel with Week 1)
 
-- [ ] **Portal recon**: open the submission portal and extract the *actual* artifact
-      requirements — video length/format, whitepaper template, whether a live demo
-      is required. (Not published publicly; everything below assumes
-      video + written description.)
+- [x] **Portal recon** (done 2026-06-02): actual requirements extracted from the live
+      submission form — see `docs/SUBMISSION.md`. Headline: form + **≤10-page PDF with a
+      mandated 3-section outline (the evaluation basis)** + **≤10-min technical video**;
+      finalists do a live demo. PDF outline supersedes the "video + written description"
+      assumption.
+- [ ] **Intention to Submit email** → AI-challenge@hl7.org (Kombo): contact details, team
+      name/participants, organization, country, brief topic description. **Required "by the
+      posted dates" — dates not public, so send early.** Also use it to request the
+      *published evaluation factors* referenced in the rules.
 - [ ] **Team**: confirm whether this enters as a solo project or Medic/CHT-community-
-      backed. "Collaboration" is an explicit judging axis. Talk to Medic colleagues.
+      backed. Talk to Medic colleagues. *(Note: "collaboration is a judging axis" is
+      unverified — not among the rules' named factors; see SUBMISSION.md correction #2.)*
 - [ ] **Naming/branding check**: confirm comfort using eCHIS architecture as the
       *reference deployment target* (public information only) in submission materials.
 - [ ] License decision (Apache-2.0 vs MIT) before first code commit.

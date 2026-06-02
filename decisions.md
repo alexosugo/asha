@@ -98,3 +98,19 @@ Apache-2.0 vs MIT. Blocks first code commit (ROADMAP Week 0). Apache-2.0 leans s
 ## D-014 — Repo visibility — *open*
 
 Public repo strengthens an "Open Solution Award" story and lets the submission link working code; private-until-submission reduces scooping risk (low, given the niche). Target: resolve by end of Week 1.
+
+## D-015 — Submission requirements recovered from the live portal form (2026-06-02)
+
+**Context**: ROADMAP Week 0 "portal recon". The public challenge page publishes no artifact specs. The HubSpot share-link token was decoded to the form GUID (`f503f87c-d543-44ec-8d3a-b7174d0c6c7e`, portal `2167096`) and the full form definition fetched from HubSpot's render API — primary structured data, not paraphrase.
+**Decision**: `docs/SUBMISSION.md` is the source of truth for submission artifacts. Headline facts: (1) three mandatory artifacts — structured form, **≤10-page PDF with a mandated 3-section outline that is explicitly "the basis for evaluation"**, **≤10-min technical (non-marketing) video**; finalists later do a deck + live demo. (2) An **Intention-to-Submit email** to AI-challenge@hl7.org is requested "by the posted dates" — dates not public → send early; it is also the channel to obtain the unpublished evaluation factors. (3) HL7 membership **not** required (form's own words; overrides a contrary paraphrase of the rules page). (4) Rules: HL7 claims no IP; no PII/PHI; named judging factors are originality, impact, HL7-standards use.
+**Consequences**: The PDF outline becomes the de facto rubric — ROADMAP weeks should produce its evidence ("measurable benefits" → eval harness; "challenges HL7 could improve" → AI-Transparency-on-FHIR angle). **Correction recorded**: "collaboration is an explicit judging axis" (HANDOFF, D-013) is unverified — collaboration is not among the named factors; D-013's stakes drop until the published factors arrive. The form has a dedicated Source Code Repository field, strengthening the public-repo case in D-014.
+
+## D-016 — License: Apache-2.0 (2026-06-02) — resolves D-012
+
+**Context**: D-012 open; blocked first code commit. HL7 rules claim no IP over submissions, so both candidates were legally compatible.
+**Decision**: Apache-2.0. Explicit patent grant suits a health-adjacent reference implementation; matches the FHIR ecosystem convention (HAPI FHIR is Apache-2.0).
+**Consequences**: `LICENSE` added at repo root; first code commit unblocked. D-014 (repo visibility) remains open per its original target — decide by end of Week 1.
+
+## D-011 — RESOLVED: Python + FastAPI confirmed (2026-06-02)
+
+Confirmed at Week-1 spike start per the proposal's own condition. Python 3.12+, FastAPI, `uv`-managed; pytest eval harness; ruff gates.

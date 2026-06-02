@@ -1,0 +1,30 @@
+[project]
+name = "asha"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.3",
+    "httpx>=0.28.1",
+    "uvicorn[standard]>=0.48.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.15.15",
+]
+
+[tool.ruff]
+line-length = 200
+target-version = "py312"
+
+[tool.ruff.format]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "service"]
+addopts = "--doctest-modules"
+markers = [
+    "integration: tests that require the HAPI FHIR server running",
+    "eval: eval-harness runs (slow, may call LLM providers)",
+]

@@ -28,15 +28,18 @@ The project was scoped in a deep-research session in MegaMind (the personal know
 | `docs/ROADMAP.md` | ✅ Done — week-by-week plan; Week 0 admin + Week 1 spike are next |
 | `CLAUDE.md` | ✅ Done — constraints and conventions (lumi-derived template) |
 | `decisions.md` | ✅ Seeded with founding decisions D-001…D-011 |
+| `docs/SUBMISSION.md` | ✅ Done (2026-06-02) — actual portal requirements, recovered from the live form (see D-015) |
 | Code | ❌ None yet — Week 1 spike not started |
-| GitHub remote | ❌ Not created (decision pending: public repo strengthens "Open Solution" story) |
-| License | ❌ Undecided (Apache-2.0 vs MIT) — blocks first code commit per Week 0 |
+| GitHub remote | ❌ Not created (decision pending: public repo strengthens "Open Solution" story; form has a Source Code Repository field) |
+| License | ✅ Apache-2.0 (D-016, 2026-06-02) — `LICENSE` at repo root; first code commit unblocked |
+| Intent-to-Submit email | 📝 Draft at `docs/intent-to-submit-draft.md` — Kombo to fill placeholders and send ASAP |
 
 ## Immediate next actions (in order)
 
 1. **Week 0 admin** (see `docs/ROADMAP.md`):
-   - Portal recon — open the HL7 submission portal (HSForms link on https://info.hl7.org/ai-challenge) and extract the *actual* artifact requirements (video specs, whitepaper format, demo requirement). Everything downstream assumes video + written description; verify.
-   - Team/collaboration decision — solo vs. Medic/CHT-community-backed ("collaboration" is a judging axis). Kombo to talk to Medic colleagues.
+   - ~~Portal recon~~ ✅ done — see `docs/SUBMISSION.md`. Three mandatory artifacts: form + ≤10-page PDF (mandated outline = evaluation basis) + ≤10-min technical video. Finalists do a live demo.
+   - **Intention-to-Submit email** → AI-challenge@hl7.org (Kombo, ASAP): required "by the posted dates," which are not public. Also the channel to request the unpublished evaluation factors.
+   - Team/collaboration decision — solo vs. Medic/CHT-community-backed. Kombo to talk to Medic colleagues. *(Caution: "collaboration is a judging axis" is unverified — not among the rules' named factors. See SUBMISSION.md correction #2.)*
    - License decision → record in `decisions.md`.
 2. **Week 1 spike** (the standards skeleton, end-to-end with a hardcoded card):
    - Docker Compose: HAPI FHIR JPA + Synthea seed
