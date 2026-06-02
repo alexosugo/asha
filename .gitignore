@@ -6,3 +6,11 @@ __pycache__/
 .venv/
 *.log
 .DS_Store
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Dolt database files (added by bd init)
+.dolt/
+*.db
