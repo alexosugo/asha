@@ -114,3 +114,9 @@ Public repo strengthens an "Open Solution Award" story and lets the submission l
 ## D-011 — RESOLVED: Python + FastAPI confirmed (2026-06-02)
 
 Confirmed at Week-1 spike start per the proposal's own condition. Python 3.12+, FastAPI, `uv`-managed; pytest eval harness; ruff gates.
+
+## D-017 — Synthea seed deferred to Week 2 (2026-06-02)
+
+**Context**: ROADMAP Week 1 names "HAPI FHIR JPA + Synthea seed". The spike's milestone (POST encounter → hardcoded card) needs only the hand-authored CHW scenario bundles; Synthea cannot model CHW visits anyway (ARCHITECTURE §3.1) — it supplies background population realism, which Week 1 doesn't exercise. Flagged by the plan review gate as a silent ROADMAP deviation; recording it makes it deliberate.
+**Decision**: Week 1 seeds the Questionnaire + 5 hand-authored bundles only. Synthea population layers in Week 2 alongside the scenario-library growth.
+**Consequences**: ROADMAP Week 1 box annotated; Week 2 inherits the Synthea task explicitly.

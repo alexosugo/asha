@@ -26,7 +26,7 @@ Annual Plenary & WGM, September 2026. Challenge page:
 
 Goal: a hardcoded card travels the full standards path.
 
-- [ ] Docker Compose: HAPI FHIR JPA + Synthea seed
+- [ ] Docker Compose: HAPI FHIR JPA + seed *(Synthea population deliberately deferred to Week 2 — D-017)*
 - [ ] Author the **SDC Questionnaire** for the sick-child (iCCM) assessment —
       the data contract everything else hangs off
 - [ ] ~5 hand-authored synthetic encounter Bundles (QuestionnaireResponse +

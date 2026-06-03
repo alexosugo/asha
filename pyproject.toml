@@ -22,9 +22,13 @@ target-version = "py312"
 [tool.ruff.format]
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "service"]
-addopts = "--doctest-modules"
+testpaths = ["tests", "service", "fhir"]
+pythonpath = ["."]
+addopts = "--doctest-modules -m 'not integration' --cov=service --cov=fhir --cov-fail-under=80"
 markers = [
     "integration: tests that require the HAPI FHIR server running",
     "eval: eval-harness runs (slow, may call LLM providers)",
 ]
+
+[tool.coverage.run]
+source = ["service", "fhir"]
